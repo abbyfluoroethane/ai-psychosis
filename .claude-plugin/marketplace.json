@@ -1,0 +1,63 @@
+{
+  "name": "ai-psychosis",
+  "description": "Skills that came out of using Claude an unhealthy amount.",
+  "owner": {
+    "name": "Abby Bigaouette"
+  },
+  "plugins": [
+    {
+      "name": "psychosis-check",
+      "description": "Rates how far a chat or an idea has drifted from reality.",
+      "source": "./skills/psychosis-check",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "receipts",
+      "description": "Traces claims back to where they came from.",
+      "source": "./skills/receipts",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "agent-brief",
+      "description": "Turns a chat into a brief for a coding agent.",
+      "source": "./skills/agent-brief",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "inbox-cleanup",
+      "description": "Clears a full inbox and unsubscribes.",
+      "source": "./skills/inbox-cleanup",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "draft-audit",
+      "description": "Audits a blog post or essay and keeps the author's voice.",
+      "source": "./skills/draft-audit",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "ste",
+      "description": "Writes procedures in Simplified Technical English.",
+      "source": "./skills/ste",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}

@@ -1,14 +1,10 @@
 # ai-psychosis
 
-My Claude system prompt, and some skills that came out of using Claude too much.
-
-## System prompt
-
-[claude-system-prompt.md](claude-system-prompt.md) goes in Claude's settings, under Instructions for Claude. Edit the tools section at the bottom before you use it.
+My Claude system prompt, and some skills that came out of using Claude an unhealthy amount.
 
 ## Skills
 
-| Skill | What it does | Say |
+| Skill | About | Trigger |
 |---|---|---|
 | [psychosis-check](skills/psychosis-check/SKILL.md) | Rates how far a chat or an idea has drifted from reality, and checks whether the model hyped it. Not a clinical tool. | "psychosis check" |
 | [receipts](skills/receipts/SKILL.md) | Traces claims back to where they came from. Finds guesses that turned into facts. | "source?" |

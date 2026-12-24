@@ -17,6 +17,23 @@ These are new and have not been tested yet. Read a skill before you install it, 
 
 ## Install
 
+### From the marketplace
+
+This repo is a plugin marketplace. Add it once, then install the skills you want.
+
+**Claude Code:**
+
+```
+/plugin marketplace add abbyfluoroethane/ai-psychosis
+/plugin install receipts@ai-psychosis
+```
+
+Swap `receipts` for any skill name in the table.
+
+**Claude app:** go to Plugins > Add > Add marketplace and enter `abbyfluoroethane/ai-psychosis`. Then add the skills you want.
+
+### By hand
+
 **Claude Code:** copy the skills you want into your skills folder.
 
 ```sh

@@ -1,6 +1,6 @@
 # ai-psychosis
 
-My Claude system prompt, and some skills that came out of using Claude an unhealthy amount.
+A collection of my preferences, config files, and skills for AI tools.
 
 ## Skills
 
